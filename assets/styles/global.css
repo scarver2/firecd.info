@@ -1,0 +1,38 @@
+﻿* {    font-family: Geneva, Arial, Helvetica, san-serif;
+     font-size: 9pt; 
+     color: #666;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    /*background: #ccc url(../images/background.gif) no-repeat;*/
+    background-color: #ccc; }
+
+a {color: #666; }
+a:link {color: #666; }
+a:visited {color: #666; }
+
+a img { border: 0; }
+
+#content { margin: 47px; width: 602px; }
+
+h1 { color: #333; font-size: 13pt; }
+h2 { color: #333; font-size: 12pt; }
+
+#samples_table { margin: 47px 0 47px; width: 603px; }
+#samples_table tr td {text-align:center; color: #333;}
+#samples_table .row2 td {padding:0 0 20px 0;}
+
+#kudos_table { margin: 47px 0;  width:603px;}
+#kudos_table tr td {text-align:center; color: #333; width:143px; }
+
+#sample #sample_image { float:left; margin: 0 20px 0 0;  }
+#sample #stats {list-style-type: none;}
+#sample #samples_nav { clear:left;}
+#sample #samples_nav ul li { display: inline;list-style-type: none; }
+#sample #samples_nav ul li.active img { border: solid 2px Yellow; }
+#sample sub { font-size: 7pt; }
+
+#header a img { margin: 0 500px 0 0; float: left; clear:right;}
+#header { border-bottom: solid 2px #666; padding: 0 0 2px;}
